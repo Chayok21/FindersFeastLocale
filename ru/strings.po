@@ -173,3 +173,8 @@ msgstr "Пара жутких закусок!\nДля милого мясоед�
 msgctxt "wanda-hint"
 msgid "A face with some hands,\nand crammed all full of gears.\nBe sure to have tools,\nor you'll be at it for years!"
 msgstr "Лицо с руками тремя,\nВнутри полно пружин.\nИ инструментами гремя,\nТы справишься за миг один!"
+
+#. wilson-hint
+msgctxt "wilson-hint"
+msgid "A final survivor!\We're almost all done!\A quick visit to all,\And the season is won!"
+msgstr "Последний выживший в строю!\nПочти окончен трудный путь!\nОсталось обойти всех нас —\nИ в этот миг сезон твой сдан!"
